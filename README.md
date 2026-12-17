@@ -98,9 +98,7 @@ No build tools, package installs, or backend servers required.
    git clone [https://github.com/amaresh07-hub/VoLT_ChECK.git](https://github.com/amaresh07-hub/VoLT_ChECK.git)
    cd VoLT_ChECK
    ```
-2. **Launch the app:**
-   - Open `index.html` directly in any modern browser (Chrome, Edge, Brave, Firefox, or Safari), **or**
-   - Use VS Code's **Live Server** extension for local development.
+
 
 ---
 
